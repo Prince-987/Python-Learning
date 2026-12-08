@@ -1,10 +1,10 @@
-# age=int(input("age:")) 
-# if(age>18):
-#     print("you can vote")
-# elif(age<18):
-#         print("you cannot vote")
-# else:
-#             print("you vote at 1 poll")
+ age=int(input("age:")) 
+if(age>18):
+    print("you can vote")
+elif(age<18):
+        print("you cannot vote")
+else:
+            print("you vote at 1 poll")
 A=int(input("A:"))
 G=input("M/F:")
 if((A==1 or A==2 )and G=="M"):
